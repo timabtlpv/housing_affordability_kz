@@ -1,0 +1,17 @@
+Housing affordability in Kazakhstan's 20 regions
+Copyright (c) 2026 Timur Abutalipov, Amir Sabirzhan, Altynay Zhumagaliyeva
+(KBTU Business School, Data Analysis and Economic Forecasting)
+
+This work (code, models, website and texts) is licensed under the
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+You may copy and share this work unchanged, for non-commercial purposes only, and only if you:
+  - give appropriate credit to all three authors named above,
+  - link to this license and to the published site
+    https://timabtlpv.github.io/housing_affordability_kz/ .
+You may NOT modify, adapt or build upon this work and distribute the result,
+and you may NOT remove or alter the authors' names or this notice.
+
+Source data: Bureau of National Statistics of the Republic of Kazakhstan (stat.gov.kz),
+AFR::macroKZ (CRAN). The data remain subject to their publishers' terms.
