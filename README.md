@@ -1,6 +1,6 @@
 # Housing affordability in Kazakhstan’s 20 regions
 
-**Live site:** https://timabtlpv.github.io/housing_affordability_kz/
+**Live site:** https://timabtlpv.github.io/housing_affordability_kz/ — in English, Russian and Kazakh (Қазақша).
 
 How affordable is housing for a typical family in each of Kazakhstan’s 20 regions, what mortgage terms would make it affordable, and what happens by 2031 and in a crisis. Built on official data of the Bureau of National Statistics of Kazakhstan.
 
